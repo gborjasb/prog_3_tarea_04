@@ -200,11 +200,11 @@ $T(n) = T(n/3) + O(1)$
 
 entonces $T(n/3^i) = T(n/3^{i+1}) + O(1)$
 
-es decir $T(n/3^i) - T(n/3^{i+1}) = O(1)$, desde $i = 0, 1, 2, \ldots, \text{MAX_Profundidad}$
+es decir $T(n/3^i) - T(n/3^{i+1}) = O(1)$, desde $i = 0, 1, 2, \ldots, \text{MAXProfundidad}$
 
 **Parte 4:**
 
-Para calcular la máxima profundidad notar que si $n/3^i < 1$ entonces se termina el algoritmo, así $\log_3 n < i$, por lo tanto $i_{max} = \lceil \log_3 n \rceil = \text{MAX_Profundidad}$
+Para calcular la máxima profundidad notar que si $n/3^i < 1$ entonces se termina el algoritmo, así $\log_3 n < i$, por lo tanto $i_{max} = \lceil \log_3 n \rceil = \text{MAXProfundidad}$
 
 **Parte 2, 3, 4:**
 
